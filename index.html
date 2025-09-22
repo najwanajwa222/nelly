@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Nelly Nur Ilmatunnajwa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3e8ff; /* Lavender muda */
+            color: #4a216f; /* Ungu gelap */
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(114, 50, 153, 0.1);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(114, 50, 153, 0.2);
+        }
+        .header-bg {
+            background: linear-gradient(135deg, #723299, #a361c4);
+            border-radius: 1.5rem;
+            padding: 3rem;
+            color: #fff;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .header-bg::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            opacity: 0.2;
+            pointer-events: none;
+        }
+        .glow-chart {
+            filter: drop-shadow(0 0 10px #7c3aed) drop-shadow(0 0 20px #7c3aed);
+        }
+        .tabs button {
+            background-color: #e9d5ff; /* Ungu muda */
+            color: #4a216f;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .tabs button.active {
+            background-color: #723299;
+            color: #fff;
+        }
+        .tabs button:hover {
+            background-color: #a361c4;
+            color: #fff;
+        }
+        .javanese-script {
+            font-family: 'Noto Sans Javanese', serif;
+            font-size: 1.5rem;
+        }
+        .animate-up {
+            animation: fadeInUp 1s ease-in-out;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Header -->
+    <header class="header-bg animate-up">
+        <div class="flex flex-col items-center">
+            <div class="relative w-40 h-40 rounded-full overflow-hidden mb-4 border-4 border-white">
+                <img src="profil.jpg" alt="Foto Nelly" class="w-full h-full object-cover">
+            </div>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold mb-2">Nelly Nur Ilmatunnajwa</h1>
+            <p class="text-xl sm:text-2xl font-light">Siswi SMK Ma'arif NU Tirto</p>
+        </div>
+    </header>
+
+    <!-- Content Sections -->
+    <main class="mt-8">
+        <!-- Tabs for Language Selection -->
+        <div class="tabs flex flex-wrap justify-center space-x-2 sm:space-x-4 mb-8 animate-up">
+            <button class="active" onclick="changeLang('id')">ID</button>
+            <button onclick="changeLang('en')">EN</button>
+            <button onclick="changeLang('jv')">JV</button>
+            <button onclick="changeLang('ar')">AR</button>
+            <button onclick="changeLang('jvl')">JVL</button>
+        </div>
+
+        <!-- Language-specific content -->
+        <div id="content-id" class="lang-content animate-up">
+            <!-- Biodata Diri -->
+            <section class="card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Biodata Diri</h2>
+                <div class="space-y-2">
+                    <p><strong>Nama:</strong> Nelly Nur Ilmatunnajwa</p>
+                    <p><strong>Tempat, Tanggal Lahir:</strong> Pekalongan, 09 Maret 2009</p>
+                    <p><strong>Alamat:</strong> Desa Ngln, RT 01 RW 03, Tirto, Pekalongan</p>
+                    <p><strong>Jenis Kelamin:</strong> Perempuan</p>
+                    <p><strong>Agama:</strong> Islam</p>
+                    <p><strong>Kewarganegaraan:</strong> Indonesia</p>
+                    <p><strong>Status:</strong> Pelajar</p>
+                    <p><strong>Email:</strong> <a href="mailto:n2646103@gmail.com" class="text-purple-600 hover:underline">n***@gmail.com</a></p>
+                    <p><strong>No. Telpon:</strong> 0856********</p>
+                </div>
+            </section>
+
+            <!-- Pendidikan -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Pendidikan</h2>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>MI Salafiyah Ngln (2015-2021)</li>
+                    <li>SMPN 2 Tirto (2021-2024)</li>
+                    <li>SMK Ma'arif NU Tirto (2024)</li>
+                </ul>
+            </section>
+
+            <!-- Keterampilan -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Keterampilan</h2>
+                <p>Memiliki kemampuan mendesain grafis dengan canva</p>
+            </section>
+
+            <!-- Riwayat Hidup / Pengalaman -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Riwayat Hidup / Pengalaman</h2>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>Menjadi ketua kelas di SMP kelas 8</li>
+                    <li>Mengikuti studytour ke Bandung saat kelas 8</li>
+                </ul>
+            </section>
+
+            <!-- Prestasi -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Prestasi</h2>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>Juara 2 Lomba angklung tingkat kecamatan</li>
+                    <li>Mendapatkan peringkat 1 di TPQ</li>
+                </ul>
+            </section>
+
+            <!-- Statistik Kegiatan Sehari-hari -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Statistika Kegiatan Sehari-hari</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <canvas id="dailyActivityChart" class="glow-chart"></canvas>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Rincian Kegiatan</h3>
+                        <ul class="list-disc list-inside space-y-1">
+                            <li>Tidur: 8 jam/hari</li>
+                            <li>Sekolah: 8 jam/5 hari</li>
+                            <li>Belajar mandiri: 2 jam/5 hari</li>
+                            <li>Hobi: 3 jam/4 hari</li>
+                            <li>Membersihkan rumah: 1 jam/hari</li>
+                            <li>Lain-lain: 4 jam</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+             
+            <!-- Hobi -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Hobi</h2>
+                <p>Berikut adalah hobi yang saya jalani, disajikan dalam persentase minat.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-4">
+                    <div>
+                        <canvas id="hobbiesPieChart" class="glow-chart"></canvas>
+                    </div>
+                    <div>
+                        <canvas id="hobbiesBarChart" class="glow-chart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tabel Data -->
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Ringkasan Data</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full table-auto border-collapse">
+                        <thead>
+                            <tr class="bg-purple-200">
+                                <th class="p-4 text-left border rounded-tl-lg">Kategori</th>
+                                <th class="p-4 text-left border">Deskripsi</th>
+                                <th class="p-4 text-left border">Tipe</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-4 border">Prestasi</td>
+                                <td class="p-4 border">Mendapatkan peringkat 1 di TPQ</td>
+                                <td class="p-4 border">Akademik</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 border">Prestasi</td>
+                                <td class="p-4 border">Juara 2 lomba angklung tingkat kecamatan</td>
+                                <td class="p-4 border">Non-akademik</td>
+                            </tr>
+                            <tr class="bg-purple-100">
+                                <td colspan="2" class="p-4 text-right font-bold border">Total Prestasi</td>
+                                <td class="p-4 border">2</td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="p-4 text-right font-bold border">Presentase Prestasi Akademik</td>
+                                <td class="p-4 border">50%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="overflow-x-auto mt-8">
+                    <table class="w-full table-auto border-collapse">
+                        <thead>
+                            <tr class="bg-purple-200">
+                                <th class="p-4 text-left border">Kegiatan Mingguan</th>
+                                <th class="p-4 text-left border">Jumlah (Jam/Minggu)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-4 border">Tidur</td>
+                                <td class="p-4 border">56 jam</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 border">Sekolah</td>
+                                <td class="p-4 border">30 jam</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 border">Bersantai</td>
+                                <td class="p-4 border">7 jam</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 border">Hobi</td>
+                                <td class="p-4 border">12 jam</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 border">Membersihkan Rumah</td>
+                                <td class="p-4 border">7 jam</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 border">Lain-lain</td>
+                                <td class="p-4 border">28 jam</td>
+                            </tr>
+                            <tr class="bg-purple-100">
+                                <td class="p-4 text-right font-bold border">Total Kegiatan</td>
+                                <td class="p-4 border">140 jam</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-4 text-center">Rata-rata kegiatan per hari: 20 jam</p>
+                <p class="text-center">Modus hobi: Mendengar Musik</p>
+            </section>
+        </div>
+
+        <!-- English Content -->
+        <div id="content-en" class="lang-content hidden animate-up">
+            <section class="card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Personal Data</h2>
+                <div class="space-y-2">
+                    <p><strong>Name:</strong> Nelly Nur Ilmatunnajwa</p>
+                    <p><strong>Place, Date of Birth:</strong> Pekalongan, March 09, 2009</p>
+                    <p><strong>Address:</strong> Ngalian Village, RT 01 RW 03, Tirto, Pekalongan</p>
+                    <p><strong>Gender:</strong> Female</p>
+                    <p><strong>Religion:</strong> Islam</p>
+                    <p><strong>Nationality:</strong> Indonesia</p>
+                    <p><strong>Status:</strong> Student</p>
+                    <p><strong>Email:</strong> <a href="mailto:n2646103@gmail.com" class="text-purple-600 hover:underline">n2646103@gmail.com</a></p>
+                    <p><strong>Phone:</strong> 085600910783</p>
+                </div>
+            </section>
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Education</h2>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>MI Salafiyah Ngalian (2015-2021)</li>
+                    <li>SMPN 2 Tirto (2021-2024)</li>
+                    <li>SMK Ma'arif NU Tirto (2024)</li>
+                </ul>
+            </section>
+        </div>
+        
+        <!-- Javanese Content -->
+        <div id="content-jv" class="lang-content hidden animate-up">
+            <section class="card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Biodata Diri</h2>
+                <div class="space-y-2">
+                    <p><strong>Asma:</strong> Nelly Nur Ilmatunnajwa</p>
+                    <p><strong>Papan, Tanggal Lair:</strong> Pekalongan, 09 Maret 2009</p>
+                    <p><strong>Alamat:</strong> Desa Ngalian, RT 01 RW 03, Tirto, Pekalongan</p>
+                    <p><strong>Jinis Kelamin:</strong> Wedok</p>
+                    <p><strong>Agama:</strong> Islam</p>
+                    <p><strong>Warga Negara:</strong> Indonesia</p>
+                    <p><strong>Status:</strong> Murid</p>
+                    <p><strong>Email:</strong> <a href="mailto:n2646103@gmail.com" class="text-purple-600 hover:underline">n2646103@gmail.com</a></p>
+                    <p><strong>Nomer Telpon:</strong> 085600910783</p>
+                </div>
+            </section>
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">Pendhidhikan</h2>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>MI Salafiyah Ngalian (2015-2021)</li>
+                    <li>SMPN 2 Tirto (2021-2024)</li>
+                    <li>SMK Ma'arif NU Tirto (2024)</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Arabic Content -->
+        <div id="content-ar" class="lang-content hidden animate-up" dir="rtl">
+            <section class="card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">البيانات الشخصية</h2>
+                <div class="space-y-2">
+                    <p><strong>الاسم:</strong> نيللي نور علمة النجوى</p>
+                    <p><strong>مكان وتاريخ الميلاد:</strong> بيكالونغان، 09 مارس 2009</p>
+                    <p><strong>العنوان:</strong> قرية نغاليان، تيرتو، بيكالونغان</p>
+                    <p><strong>الجنس:</strong> أنثى</p>
+                    <p><strong>الديانة:</strong> الإسلام</p>
+                    <p><strong>الجنسية:</strong> إندونيسية</p>
+                    <p><strong>الحالة:</strong> طالبة</p>
+                    <p><strong>البريد الإلكتروني:</strong> <a href="mailto:n2646103@gmail.com" class="text-purple-600 hover:underline">n2646103@gmail.com</a></p>
+                    <p><strong>رقم الهاتف:</strong> 085600910783</p>
+                </div>
+            </section>
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">التعليم</h2>
+                <ul class="list-disc list-inside space-y-2">
+                    <li>مدرسة صلاحية نغاليان الابتدائية (2015-2021)</li>
+                    <li>مدرسة SMPN 2 تيرتو المتوسطة (2021-2024)</li>
+                    <li>مدرسة SMK مَعَارِف نُو تيرتو الثانوية (2024)</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Javanese Script (Aksara Jawa) Content -->
+        <div id="content-jvl" class="lang-content hidden animate-up">
+            <section class="card">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">ꦧꦶꦪꦺꦴꦢꦠꦢꦶꦫꦶ</h2>
+                <div class="javanese-script space-y-2">
+                    <p><strong>ꦤꦩ:</strong> ꦤꦺꦭ꧀ꦭꦶ ꦤꦸꦂ ꦆꦭ꧀ꦩꦠꦸꦤ꧀ꦤꦗ꧀ꦮ</p>
+                    <p><strong>ꦥꦥꦤ꧀, ꦠꦁꦒꦭ꧀ ꦭꦻꦂ:</strong> ꦥꦺꦏꦭꦺꦴꦔꦤ꧀, 09 ꦩꦉꦠ꧀ 2009</p>
+                    <p><strong>ꦲꦭꦩꦠ꧀:</strong> ꦢꦺꦱ ꦔꦭꦶꦪꦤ꧀, ꦫ꧀ꦠ 01 ꦫ꧀ꦮ 03, ꦠꦶꦂꦠ, ꦥꦺꦏꦭꦺꦴꦔꦤ꧀</p>
+                    <p><strong>ꦗꦶꦤꦶꦱ꧀ ꦏꦼꦭꦩꦶꦤ꧀:</strong> ꦮꦼꦢꦺꦴꦏ꧀</p>
+                    <p><strong>ꦲꦒꦩ:</strong> ꦆꦱ꧀ꦭꦩ꧀</p>
+                    <p><strong>ꦮꦂꦒ ꦤꦺꦒꦫ:</strong> ꦆꦤ꧀ꦢꦺꦴꦤꦺꦱꦶꦪ</p>
+                    <p><strong>ꦱ꧀ꦠꦠꦸꦱ꧀:</strong> ꦥꦼꦭꦗꦂ</p>
+                    <p><strong>ꦲꦶꦩꦻꦭ꧀:</strong> <a href="mailto:n2646103@gmail.com" class="text-purple-600 hover:underline">ꦤ 2646103@gmail.com</a></p>
+                    <p><strong>ꦤꦺꦴ ꦠꦼꦭ꧀ꦥꦺꦴꦤ꧀:</strong> 085600910783</p>
+                </div>
+            </section>
+            <section class="card animate-up">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4">ꦥꦼꦤ꧀ꦝꦶꦣꦶꦏꦤ꧀</h2>
+                <ul class="javanese-script list-disc list-inside space-y-2">
+                    <li>ꦩꦶ ꦱꦭꦥ꦳ꦶꦪꦃ ꦔꦭꦶꦪꦤ꧀ (2015-2021)</li>
+                    <li>ꦱ꧀ꦩ꧀ꦥ꧀ꦤ꧀ 2 ꦠꦶꦂꦠ (2021-2024)</li>
+                    <li>ꦱ꧀ꦩ꧀ꦏ ꦩꦲꦫꦶꦥ꦳꧀ ꦤꦸ ꦠꦶꦂꦠ (2024)</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Motto, Minat, Harapan -->
+        <section class="card animate-up">
+            <h2 class="text-2xl sm:text-3xl font-bold mb-4">Motto, Minat, Harapan</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Motto Hidup</h3>
+                    <p>"Jangan menyerah."</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Minat</h3>
+                    <ul class="list-disc list-inside">
+                        <li>Seni: menyanyi</li>
+                        <li>Olahraga: berenang</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-2">Harapan Masa Depan</h3>
+                    <p>Semoga tercapai semua harapan yang diinginkan.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center mt-8 py-8">
+        <p class="text-lg italic text-gray-600">"Setiap langkah kecil adalah kemajuan. Teruslah bergerak maju, meskipun perlahan."</p>
+        <p class="mt-2 font-bold text-gray-700">_Nelly</p>
+    </footer>
+
+</div>
+
+<script>
+    // JavaScript untuk Chart.js
+    const dailyActivityData = {
+        labels: ['Tidur', 'Sekolah', 'Belajar Mandiri', 'Hobi', 'Bersih-bersih', 'Lain-lain'],
+        datasets: [{
+            label: 'Jam/hari',
+            data: [8, 8, 2, 3, 1, 4],
+            backgroundColor: [
+                'rgba(147, 51, 234, 0.8)',
+                'rgba(126, 34, 206, 0.8)',
+                'rgba(107, 114, 128, 0.8)',
+                'rgba(76, 29, 149, 0.8)',
+                'rgba(129, 140, 248, 0.8)',
+                'rgba(168, 85, 247, 0.8)'
+            ],
+            borderColor: [
+                'rgba(147, 51, 234, 1)',
+                'rgba(126, 34, 206, 1)',
+                'rgba(107, 114, 128, 1)',
+                'rgba(76, 29, 149, 1)',
+                'rgba(129, 140, 248, 1)',
+                'rgba(168, 85, 247, 1)'
+            ],
+            borderWidth: 1
+        }]
+    };
+
+    const dailyActivityConfig = {
+        type: 'pie',
+        data: dailyActivityData,
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'top',
+                    labels: { color: '#4a216f' }
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(tooltipItem) {
+                            return `${tooltipItem.label}: ${tooltipItem.raw} jam`;
+                        }
+                    }
+                }
+            }
+        }
+    };
+    
+    // Hobi Data
+    const hobbiesData = {
+        labels: ['Berkuliner', 'Bernyanyi', 'Mendengar Musik', 'Bepergian'],
+        datasets: [{
+            data: [25, 20, 30, 25],
+            backgroundColor: [
+                'rgba(168, 85, 247, 0.8)',
+                'rgba(129, 140, 248, 0.8)',
+                'rgba(192, 132, 252, 0.8)',
+                'rgba(147, 51, 234, 0.8)'
+            ],
+            borderColor: [
+                'rgba(168, 85, 247, 1)',
+                'rgba(129, 140, 248, 1)',
+                'rgba(192, 132, 252, 1)',
+                'rgba(147, 51, 234, 1)'
+            ],
+            borderWidth: 1
+        }]
+    };
+
+    const hobbiesPieConfig = {
+        type: 'pie',
+        data: hobbiesData,
+        options: {
+            responsive: true,
+            plugins: {
+                legend: {
+                    position: 'top',
+                    labels: { color: '#4a216f' }
+                },
+                tooltip: {
+                    callbacks: {
+                        label: function(tooltipItem) {
+                            return `${tooltipItem.label}: ${tooltipItem.raw}%`;
+                        }
+                    }
+                }
+            }
+        }
+    };
+
+    const hobbiesBarConfig = {
+        type: 'bar',
+        data: hobbiesData,
+        options: {
+            responsive: true,
+            plugins: {
+                legend: { display: false },
+                title: {
+                    display: true,
+                    text: 'Tingkat Minat Hobi',
+                    color: '#4a216f'
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    max: 100,
+                    ticks: {
+                        callback: function(value) {
+                            return value + '%';
+                        },
+                        color: '#4a216f'
+                    },
+                    grid: {
+                        color: 'rgba(74, 33, 111, 0.2)'
+                    }
+                },
+                x: {
+                    ticks: {
+                        color: '#4a216f'
+                    },
+                    grid: {
+                        color: 'rgba(74, 33, 111, 0.2)'
+                    }
+                }
+            }
+        }
+    };
+
+    window.onload = function() {
+        new Chart(document.getElementById('dailyActivityChart'), dailyActivityConfig);
+        new Chart(document.getElementById('hobbiesPieChart'), hobbiesPieConfig);
+        new Chart(document.getElementById('hobbiesBarChart'), hobbiesBarConfig);
+    };
+
+    // Fungsi untuk ganti bahasa
+    function changeLang(lang) {
+        const contents = document.querySelectorAll('.lang-content');
+        contents.forEach(content => {
+            content.classList.add('hidden');
+        });
+        document.getElementById(`content-${lang}`).classList.remove('hidden');
+
+        const buttons = document.querySelectorAll('.tabs button');
+        buttons.forEach(button => {
+            button.classList.remove('active');
+        });
+        document.querySelector(`.tabs button[onclick="changeLang('${lang}')"]`).classList.add('active');
+    }
+
+</script>
+
+</body>
+</html>
